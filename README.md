@@ -12,3 +12,12 @@
 3) Open `Main.java` in the `test` source folder.
 4) Change the `base` path to your desired model location and update the file names if below that if neccessary.
 5) Run the file as a Unit test. The output files will automatically be generated where the web viewer expects them.
+
+## Running the Webviewer
+Before being able to view a modle in the web viewer, you need to convert it (see above).
+
+0) Make sure you have the latest version of Node.js installed. You can download it from [Node.js official website](https://nodejs.org/).
+1) Open a console inside the `webViewer` subfolder
+2) Run `npm install` to install the required dependencies.
+3) Run `npm run dev` to start the web server.
+4) Open your web browser and navigate to `http://localhost:5173` to view the Palladio Webviewer.
